@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.autoride.DashboardController">
+
+    <!-- Sidebar -->
+    <left>
+        <VBox spacing="20" style="-fx-background-color: #0b5b34; -fx-padding: 30;">
+            <Label text="AutoRide" style="-fx-text-fill: white; -fx-font-size: 22; -fx-font-weight: bold;" />
+            <Button text="Dashboard" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+            <Button text="Car Management" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+            <Button text="Booking Management" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+            <Button text="Customer Management" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+            <Button text="User Management" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+        </VBox>
+    </left>
+
+    <!-- Main Content -->
+    <center>
+        <Label text="Dashboard Content Here" style="-fx-font-size: 24; -fx-padding: 40;" />
+    </center>
+
+</BorderPane>

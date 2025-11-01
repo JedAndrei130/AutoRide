@@ -1,0 +1,55 @@
+/* Root background */
+.root {
+    -fx-background-color: #e9f3ec;
+}
+
+/* Main container styling */
+.vbox {
+    -fx-background-color: white;
+    -fx-padding: 30;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 10, 0, 0, 2);
+}
+
+/* Title label */
+.label-autoRide {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #007a3d;
+}
+
+/* Input fields */
+.text-field, .password-field {
+    -fx-pref-height: 40;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+/* Sign In button */
+.button-signIn {
+    -fx-background-color: #007a3d;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5;
+    -fx-padding: 8 16;
+    -fx-pref-height: 40;
+    -fx-pref-width: 250;
+    -fx-cursor: hand;
+}
+
+.button-signIn:hover {
+    -fx-background-color: #006333;
+}
+
+/* Message Label */
+.label-message {
+    -fx-font-size: 13px;
+    -fx-text-fill: gray;
+}
+
+/* Demo account labels */
+.label-demo, .label-demo-info {
+    -fx-text-fill: gray;
+    -fx-font-size: 12px;
+}
